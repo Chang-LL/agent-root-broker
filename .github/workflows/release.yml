@@ -162,7 +162,7 @@ jobs:
             }
           done
       - name: Set up Cloudsmith CLI with GitHub OIDC
-        uses: cloudsmith-io/cloudsmith-cli-action@ad73fafb92e3e29a5166c529464c2df7658a608e # v3.1.0
+        uses: cloudsmith-io/cloudsmith-cli-action@43ad6309c0e532af72d816fb256fa2f3161f765a # v3.3.1
         with:
           cli-version: "1.24.0"
           oidc-namespace: ${{ vars.CLOUDSMITH_NAMESPACE }}
